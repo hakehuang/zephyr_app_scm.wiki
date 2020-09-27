@@ -10,3 +10,10 @@ RAM : [RAM Report](https://github.com/hakehuang/zephyr_app_scm/wiki/footprint-re
 ROM : [ROm Report](https://github.com/hakehuang/zephyr_app_scm/wiki/Footprint-ROM-Report-FRDM_K64F)
 
 > total ROM: 21888
+
+
+## mimxrt685_evk_cm33
+
+RAM: [RAm Report](https://github.com/hakehuang/zephyr_app_scm/wiki/Footprint-RAM-mimxrt685_evk_cm33)
+
+> total RAM: 8111
