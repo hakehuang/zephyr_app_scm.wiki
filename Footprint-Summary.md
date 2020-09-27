@@ -10,7 +10,7 @@ ROM:
 RAM
 >>  west build -b <board_name> -t ram_report
 
-# V2.4.0
+# v2.4.0
 
 ## FRDM_K64F
 
