@@ -1,3 +1,14 @@
+# benchmark
+
+> benchmark application: tests/benchmark/footprint
+
+> run command: 
+
+ROM:
+>> west build -b <board_name> -t rom_report
+
+RAM
+>>  west build -b <board_name> -t ram_report
 
 # V2.4.0
 
