@@ -1,8 +1,8 @@
 # Footprint summary
 
-|  release | platfrom  | RAM (byte)| ROM(byte) |
+|  release | platfrom  | RAM (byte)| ROM (byte) |
 |  ----    | ----  | ----  | ----  |
-| v2.4.0  | FRDM_K64F |8178 | 21888|
+| v2.4.0  | frdm_k64f |8178 | 21888|
 | v2.4.0  | mimxrt685_evk_cm33|8111 | 27564|
 |v2.4.0 |mimxrt1064_evk |8746 |29448 |
 
@@ -21,7 +21,7 @@ RAM
 
 # v2.4.0
 
-## FRDM_K64F
+## frdm_k64f
 
 RAM : [RAM Report](https://github.com/hakehuang/zephyr_app_scm/wiki/footprint-report-ram-FRDM_K64F)
 
